@@ -91,29 +91,29 @@ plant to be entirely independent in the sense that it will monitor and look afte
 to raise plants of their own may see this as an efficient and easy method to providing the best care for 
 their plant possible.
 
-Measured Values/Constants
+**Measured Values/Constants**
 
 Moisture Sensor Voltage Values:
 
-Not immersed in anything (air): 3.7 Volts. 
-Immersed in dry soil: 3.5 Volts. 
-Immersed in water-saturated soil 3.2 Volts. 
-Immersed in a clear glass of water 2.5 Volts.
+* Not immersed in anything (air): 3.7 Volts. 
+* Immersed in dry soil: 3.5 Volts.
+* Immersed in water-saturated soil 3.2 Volts.
+* Immersed in a clear glass of water 2.5 Volts.
 
 Pump Timing Value:
 
-Pump: approx. 25mL / 5s → 5mL/s
-Therefore, 1L in 200s (3min 33s)
+* Pump: approx. 25mL / 5s → 5mL/s
+* Therefore, 1L in 200s (3min 33s)
 
 Temperature Sensor Values (spearmint plant preference):
 
-Hot: 21°C
-Cold: 13°C
-Pristine: 17°C
+* Hot: 21°C
+* Cold: 13°C
+* Pristine: 17°C
 
 Light Sensor Voltage Values:
 
-Sunlight: 1.5 Volts. 
-Dark: 0.5 Volts.
+* Sunlight: 1.5 Volts. 
+* Dark: 0.5 Volts.
 
 
