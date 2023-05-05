@@ -116,4 +116,7 @@ Light Sensor Voltage Values:
 * Sunlight: 1.5 Volts. 
 * Dark: 0.5 Volts.
 
-
+### Final Full Report Document
+[Click Here to View the Full Report](https://github.com/goodkidali/AdvancedPlantWateringSystem/blob/main/Documents/Ali%20Saheb%20-%20Major%20Project%20Report%20Final.pdf)
+### Video Demonstration Link
+[Click Here to View the Video Demonstration](https://www.youtube.com/watch?v=F8PaIb0cIRc) (Under 5 minute requirement)
